@@ -1,0 +1,26 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="g5(2gD47i2E.]NOi)*fU">j</variable><variable id="E1Na^6FWno=F)fR,+@0I">counts</variable><variable id="e+Cjmd.=a)`w|eK~TtdY">center</variable><variable id="3Wy[a0DNkrSCKIn-O=3o">l</variable><variable id="!|mj2.M+sUP(Fd(`}/TT">itemIds</variable><variable id="6S!Z5@Y)v2OYXhbzCHNi">total</variable><variable id="lU=so|(;v40W3N}{IO):">scannerOn</variable><variable id="j#S1[S$3kQ*_o(/3cvS;">RADIUS</variable><variable id="d1+|r,7#(0%4veb?W}ev">oreNames</variable><variable id="H0*a_zjf$gB[ct8mo5p7">itemNames</variable><variable id="_Oo/F_.s#*JD|H.M+|Dm">i</variable><variable id=".F+3Fe_O6sDUw@7@kuw}">oreBlocks</variable><variable id="yr}m3I9(F+q[O$zI,f|P">airBlock</variable></variables><comment id="JtUYPbbi(!18j}]]GZt6" x="2891" y="20" w="420" h="120">
+==========================================
+JEDEN PRZEBIEG
+==========================================
+</comment><comment id=")pc^Y|p{e;b]${:j{9_D" x="3356" y="20" w="420" h="120">
+==========================================
+URUCHAMIANIE
+==========================================
+</comment><comment id="793P{Ng/{P_4wXUa_Ty@" x="20" y="2833" w="420" h="120">
+==========================================
+ZATRZYMANIE
+==========================================
+</comment><comment id="|NGT!KHSMBc`bR.~Lt5?" x="485" y="2833" w="420" h="120">
+==========================================
+PETLA SKANERA
+==========================================
+</comment><comment id="1tVfwX!$w]TjXAt+Cw0F" x="950" y="2833" w="420" h="160">
+==========================================
+ORE SCANNER 15
+MINECRAFT EDUCATION
+==========================================
+</comment><comment id="~rw~}8B-|yV=;5CA1DDA" x="1415" y="2833" w="420" h="120">
+==========================================
+LISTA RUD
+==========================================
+</comment></xml>
